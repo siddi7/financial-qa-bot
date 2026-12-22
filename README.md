@@ -25,9 +25,10 @@ git clone https://github.com/siddi7/financial-qa-bot.git
 cd financial-qa-bot
 ```
 
-2. Create a .env file with your API keys:
+2. Copy .env.example to .env and fill in your API keys:
 ```bash
 GEMINI_API_KEY=your_gemini_api_key
+GEMINI_MODEL=your_enabled_gemini_model
 PINECONE_API_KEY=your_pinecone_api_key
 ```
 
@@ -37,3 +38,5 @@ docker-compose up --build
 ```
 
 4. Access the application at http://localhost:7860
+
+The local demo sends extracted text to Pinecone and Gemini. Use sample documents only. Each upload has its own Pinecone namespace. Remove the demo namespaces from your Pinecone index when you no longer need them.

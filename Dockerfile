@@ -25,4 +25,5 @@ USER appuser
 EXPOSE 7860
 
 # Run the application
-CMD ["python", "src/main.py"]
+ENV GRADIO_SERVER_NAME=0.0.0.0
+CMD ["python", "main.py"]
