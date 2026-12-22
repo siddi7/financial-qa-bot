@@ -1,5 +1,5 @@
-# Use Python 3.10 slim image
-FROM python:3.10-slim
+# Use Python 3.12 slim image
+FROM python:3.12-slim
 
 # Set working directory
 WORKDIR /app
@@ -25,4 +25,5 @@ USER appuser
 EXPOSE 7860
 
 # Run the application
-CMD ["python", "src/main.py"]
+ENV GRADIO_SERVER_NAME=0.0.0.0
+CMD ["python", "main.py"]
